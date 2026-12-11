@@ -18,7 +18,7 @@ Tested with *APC Back-UPS ES 600M1* collected via *[NUT](https://github.com/netw
 
 |                                                                     Single-phase                                                                      |                                                                     Three-phase                                                                      |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![Screenshot of the dashboard in single-phase scenario](https://blog.moeo.org/picx-images-hosting/grafana-dashboard-ups-mib-screenshots/1-phase.webp) | ![Screenshot of the dashboard in three-phase scenario](https://blog.moeo.org/picx-images-hosting/grafana-dashboard-ups-mib-screenshots/3-phase.webp) |
+| ![Screenshot of the dashboard in single-phase scenario](https://blog.moeo.org/picg-images-hosting/grafana-dashboard-ups-mib-screenshots/1-phase.webp) | ![Screenshot of the dashboard in three-phase scenario](https://blog.moeo.org/picg-images-hosting/grafana-dashboard-ups-mib-screenshots/3-phase.webp) |
 
 ## Metrics Used
 
